@@ -99,15 +99,13 @@ footer .flinks a:hover{color:var(--ink)}
 <section class="hero"><div class="wrap">
  <div class="eyebrow">Get started</div>
  <h1>Start a conversation with Keelwater.</h1>
- <p class="lede">Pick whichever email option works for you. Each one opens a message to hello@keelwater.com with a short note already started.</p>
+ <p class="lede">Pick whichever email option works for you.</p>
  <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
   <a class="btn btn-primary" id="kw-gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@keelwater.com">Open in Gmail</a>
   <a class="btn btn-primary" id="kw-outlook" target="_blank" rel="noopener" href="https://outlook.office.com/mail/deeplink/compose?to=hello@keelwater.com">Open in Outlook</a>
-  <a class="btn btn-ghost" id="kw-mailto" href="mailto:hello@keelwater.com">Open in my mail app</a>
-  <button class="btn btn-ghost" id="kw-copy" type="button" style="cursor:pointer;background:none;font-family:inherit">Copy email address</button>
+  <a class="btn btn-primary" id="kw-mailto" href="mailto:hello@keelwater.com">Open in other mail app</a>
  </div>
  <p class="source" style="margin-top:22px">Or write to <a href="mailto:hello@keelwater.com">hello@keelwater.com</a> directly.</p>
- <p id="kw-copied" style="margin-top:8px;color:var(--green);font-weight:600;min-height:1.6em" role="status"></p>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -128,9 +126,6 @@ var t=T[k]||T["design-partnership"],to="hello@keelwater.com",s=encodeURIComponen
 document.getElementById("kw-gmail").href="https://mail.google.com/mail/?view=cm&fs=1&to="+to+"&su="+s+"&body="+b;
 document.getElementById("kw-outlook").href="https://outlook.office.com/mail/deeplink/compose?to="+to+"&subject="+s+"&body="+b;
 document.getElementById("kw-mailto").href="mailto:"+to+"?subject="+s+"&body="+b;
-document.getElementById("kw-copy").onclick=function(){var m=document.getElementById("kw-copied");
-function ok(){m.textContent="Copied: "+to}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(to).then(ok,function(){m.textContent="Email us at "+to})}else{m.textContent="Email us at "+to}};
 })();
 </script>
 <script>
